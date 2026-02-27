@@ -1,0 +1,56 @@
+#integrations {
+  padding: 5rem 4rem;
+  background: var(--paper);
+  text-align: center;
+}
+
+.integrations__sub {
+  color: var(--muted);
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.platform-pills {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin: 2.5rem 0;
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.8rem 1.8rem;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 2px solid;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.pill-shopee { border-color: #ff5722; color: #ff5722; background: rgba(255,87,34,.06); }
+.pill-lazada { border-color: #0f146d; color: #0f146d; background: rgba(15,20,109,.06); }
+.pill-tiktok { border-color: #010101; color: #010101; background: rgba(0,0,0,.05); }
+
+.integrations-micro {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  border: 1px dashed var(--border);
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+  #integrations { padding: 5rem 1.5rem; }
+  .platform-pills { gap: 0.8rem; }
+  .pill { padding: 0.7rem 1.2rem; font-size: 0.85rem; }
+}

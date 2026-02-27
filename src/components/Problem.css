@@ -1,0 +1,68 @@
+#problem {
+  padding: 7rem 4rem;
+  background: var(--ink);
+  color: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+
+#problem::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+.problem__title {
+  color: var(--cream);
+}
+
+.pain-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.pain-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 2rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.pain-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+}
+
+.pain-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 3rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.07);
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.pain-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+  color: var(--cream);
+}
+
+.pain-desc {
+  font-size: 0.9rem;
+  color: rgba(245, 240, 232, 0.6);
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  #problem { padding: 5rem 1.5rem; }
+  .pain-grid { grid-template-columns: 1fr; }
+}
